@@ -1,0 +1,14 @@
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\bin\Debug\net8.0\PageRankCalculator.exe
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\bin\Debug\net8.0\PageRankCalculator.deps.json
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\bin\Debug\net8.0\PageRankCalculator.runtimeconfig.json
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\bin\Debug\net8.0\PageRankCalculator.dll
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\bin\Debug\net8.0\PageRankCalculator.pdb
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\obj\Debug\net8.0\PageRankCalculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\obj\Debug\net8.0\PageRankCalculator.AssemblyInfoInputs.cache
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\obj\Debug\net8.0\PageRankCalculator.AssemblyInfo.cs
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\obj\Debug\net8.0\PageRankCalculator.csproj.CoreCompileInputs.cache
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\obj\Debug\net8.0\PageRankCalculator.dll
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\obj\Debug\net8.0\refint\PageRankCalculator.dll
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\obj\Debug\net8.0\PageRankCalculator.pdb
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\obj\Debug\net8.0\PageRankCalculator.genruntimeconfig.cache
+D:\LBTU MASTERS\Interneta meklēšanas tehnoloģijas - ekz\1 assignment\PageRankCalculator\obj\Debug\net8.0\ref\PageRankCalculator.dll
